@@ -1,0 +1,1 @@
+Ratings are expressed using five numbers, from 1 (strong dislike) to 5 (strong like). This user has previously purchased and rated [HistoryHere]. Given the following 20 product names: [CansHere], recommend one product for this user to purchase next. The product name you recommend is: 

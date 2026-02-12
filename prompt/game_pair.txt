@@ -1,0 +1,1 @@
+Ratings are expressed using five numbers, from 1 (strong dislike) to 5 (strong like). This user has played and rated [HistoryHere] in the previous. Given the following 2 game names: [CansHere], choose the one this user would like more and give a higher rating. Output ONLY the one title (single line).

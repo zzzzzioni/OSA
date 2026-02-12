@@ -1,0 +1,1 @@
+Ratings are expressed using five numbers, from 1 (strong dislike) to 5 (strong like). This user has previously watched and rated [HistoryHere]. Given the following 2 movie titles: [CansHere], choose the one this user would like more and give a higher rating.

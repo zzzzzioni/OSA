@@ -1,0 +1,26 @@
+# Core deep learning frameworks
+torch>=2.0.0
+pytorch-lightning>=1.9.0
+
+# LLM and fine-tuning
+transformers>=4.30.0
+peft>=0.4.0
+tokenizers>=0.13.0  # Required by transformers
+safetensors>=0.3.0  # Required by transformers for model loading
+huggingface-hub>=0.16.0  # Required for downloading models from Hugging Face
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.23.0
+pyarrow>=10.0.0  # Required for parquet file I/O
+
+# Logging and monitoring
+tensorboard>=2.12.0  # Required by pytorch-lightning for TensorBoardLogger
+torchmetrics>=0.11.0  # Required by pytorch-lightning
+
+# Utilities
+tqdm>=4.64.0
+
+# Optional but recommended
+accelerate>=0.20.0  # For distributed training and optimization
+bitsandbytes>=0.39.0  # For 8-bit optimization (optional, requires CUDA)
