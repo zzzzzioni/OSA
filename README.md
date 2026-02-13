@@ -5,13 +5,13 @@ OSA (Ordinal Semantic Anchoring) is a hybrid collaborative filtering–large lan
 ## Motivation
 
 <div align="center">
-  <img src="figs/mot.pdf" width="70%" />
+  <img src="figs/mot.png" width="70%" />
 </div>
 
 ## Overview
 
 <div align="center">
-  <img src="figs/overview.pdf" width="50%" />
+  <img src="figs/overview.png" width="50%" />
 </div>
 
 ## Prerequisites
