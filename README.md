@@ -1,4 +1,4 @@
-# OSA: Ordinal Semantic Anchoring for Hybrid CF–LLM Recommendation
+# [SIGIR 2026] OSA: Ordinal Semantic Anchoring for Hybrid CF–LLM Recommendation
 
 OSA (Ordinal Semantic Anchoring) is a hybrid collaborative filtering–large language model (CF–LLM) framework that incorporates fine-grained user preference strength into LLM-based recommendation using explicit ratings. OSA represents rating levels as numeric textual tokens and uses their token embeddings as semantic anchors to align user–item interaction representations from a CF model in the LLM latent space.
 
